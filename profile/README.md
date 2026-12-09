@@ -30,8 +30,8 @@ An optional add-on for growing communities:
 - **Gamification:** points, ranks, badges, challenges, rewards and leaderboards.
 - **Move in easily** from BuddyBoss and LearnDash.
 
-### 📱 TrueCommunity Mobile App
-Your community as your own iOS and Android app, with your name, icon and colours. Push notifications for activity and messages, and you change the look from WordPress without a new release.
+### 📱 TrueCommunity Mobile
+Your community as your own iOS and Android app, with your name, icon and colours. Push notifications for activity and messages, and you change the look from WordPress without a new release. Try it on your own Android phones and iPhones before you publish to the stores.
 
 ## Perfect for
 
@@ -41,6 +41,6 @@ Course creators and coaches · membership communities · schools and academies �
 
 1. Install **TrueCommunity** on your WordPress site (WordPress 6.3+, PHP 8.0+).
 2. Switch on the modules you need: feed, groups, courses, messages, notifications.
-3. Add **Pro** or the **Mobile App** from [truecommunitypro.com](https://truecommunitypro.com/pricing/) when you need them.
+3. Add **Pro** or **TrueCommunity Mobile** from [truecommunitypro.com](https://truecommunitypro.com/pricing/) when you need them.
 
 Questions? Read the [docs](https://truecommunitypro.com/docs/) or reach us through [truecommunitypro.com](https://truecommunitypro.com).
